@@ -75,21 +75,21 @@ public class GeoLocation {
 
 public static void main(String[] args) {
 
-    GeoLocation someLocation = new GeoLocation();
+    GeoLocation someLocation = new GeoLocation(); //rand
 
-    GeoLocation vilnius = new GeoLocation(54.683333, 25.283333);
+    GeoLocation vilnius = new GeoLocation(54.683333, 25.283333); //intended
 
-    GeoLocation kaunas = new GeoLocation(54.897222, 23.886111);
+    GeoLocation kaunas = new GeoLocation(54.897222, 23.886111);  //intended
 
-    GeoLocation nearVilnius = new GeoLocation(vilnius);
+    GeoLocation nearVilnius = new GeoLocation(vilnius); //copy
 
     someLocation.print();
     vilnius.print();
     nearVilnius.print();
 
-    System.out.println("Number of locations: " + GeoLocation.getNumLocations());
+    System.out.println("Number of locations: " + GeoLocation.getNumLocations()); //static output
 
-    System.out.println("From Vilnius to Kaunas: "
+    System.out.println("From Vilnius to Kaunas: "                 //distance calc
             + GeoLocation.distance(vilnius, kaunas));
 
     System.out.println("From Vilnius to random location: "
